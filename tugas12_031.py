@@ -12,7 +12,6 @@ def tambah_data():
         print("Nilai harus berupa angka ya, data gagal disimpan.")
         return
 
-    # pakai mode 'a' biar data lama gak kehapus
     with open(nama_file, "a", encoding="utf-8") as f:
         f.write(f"{nim},{nama},{nilai}\n")
 
